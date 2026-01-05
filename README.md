@@ -1,16 +1,42 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Gokul</h1>
+<h3 align="center">Web Developer | MERN Stack Learner | Project-Based Learner</h3>
 
-<!--
-**GOKULLSS/gokullss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Passionate about **Web Development**
+- 🌱 Currently learning **Node.js, Express & MongoDB**
+- 🛠️ Building **real-world projects** to improve my skills
+- 🚀 Interested in **Full Stack Development**
+- 📍 India
+
+---
+
+## 🛠️ Tech Stack
+
+### 🌐 Frontend
+- HTML5
+- CSS3
+- JavaScript (ES6)
+
+### 🧠 Backend
+- Node.js
+- Express.js
+
+### 🗄️ Database
+- MongoDB
+
+### 🔧 Tools
+- Git & GitHub
+- VS Code
+- GitHub Pages
+
+
+
+## 📫 Connect With Me
+
+- 💼 GitHub: https://github.com/gokullss
+
+---
+
+⭐ *“Learning by building projects every day.”*
